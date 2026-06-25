@@ -4,14 +4,12 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    
 }
 
 .main_title {
     font-family: "Young Serif", serif;
     font-weight: 400;
     font-style: normal;
-
 }
 
 .description {
@@ -19,50 +17,47 @@ body {
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
-
 }
 
 .recipe {
-    width: calc(100% - 40px);
-    max-width: 680px;
+    width: calc(100% - 2.5rem);
+    max-width: 42.5rem;
     background-color: white;
-    margin-top: 50px;
-    border-radius: 24px;
-    padding: 30px;
-    margin-bottom: 50px;
+    margin-top: 3.125rem;
+    margin-bottom: 3.125rem;
+    border-radius: 1.5rem;
+    padding: 1.875rem;
 }
 
-#hero {
+.hero {
     width: 100%;
     display: block;
-    border-radius: 16px;
+    border-radius: 1rem;
 }
 
 h1 {
     text-align: start;
-    
 }
 
 p {
     text-align: start;
-    font-size: 16px;
-    
+    font-size: 1rem;
     color: hsl(30, 10%, 34%);
 }
 
 .prep_time {
     background-color: hsl(330, 100%, 98%);
-    padding: 10px 25px;
-    margin-top: 30px;
-    border-radius: 16px;
+    padding: 0.625rem 1.5625rem;
+    margin-top: 1.875rem;
+    border-radius: 1rem;
 }
 
-h3 {
+.prep_heading {
     color: hsl(332, 51%, 32%);
     text-align: start;
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
-    font-weight: 400;
+    font-weight: 700;
     font-style: normal;
 }
 
@@ -73,29 +68,26 @@ h3 {
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
-
 }
 
 .prep_requirements {
-    padding-left: 15px;
-    padding-bottom: 15px;
-    
+    padding-left: 0.9375rem;
+    padding-bottom: 0.9375rem;
 }
 
 .prep_requirements::marker {
     color: hsl(332, 51%, 32%);
-
 }
 
 .ingredients_req {
     text-align: start;
-    
-
 }
 
-.section_title_ingredients {
+.section_title_ingredients,
+.section_title_instructions,
+.section_title_nutrition {
     font-family: "Young Serif", serif;
-    font-size: 28px;
+    font-size: 1.75rem;
     font-weight: 400;
     font-style: normal;
     color: hsl(14, 45%, 36%);
@@ -107,81 +99,61 @@ h3 {
     font-weight: 400;
     font-style: normal;
     color: hsl(24, 5%, 18%);
-
 }
 
 .list_ingredients {
-    padding-left: 15px;
-    padding-bottom: 15px;
-
+    padding-left: 0.9375rem;
+    padding-bottom: 0.9375rem;
 }
 
 .list_ingredients::marker {
     color: hsl(14, 45%, 36%);
-    
 }
 
 hr {
     border: none;
-    border-top: 1px solid #ccc;
-    margin: 20px 0;
+    border-top: 1px solid hsl(30, 18%, 87%);
+    margin: 1.25rem 0;
 }
 
 .instructions {
     text-align: start;
 }
 
-.section_title_instructions {
-    font-family: "Young Serif", serif;
-    font-size: 28px;
-    font-weight: 400;
-    font-style: normal;
-    color: hsl(14, 45%, 36%);
-}
-
 .prep_instructions {
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
-    font-size: 15px;
+    font-size: 0.9375rem;
     font-weight: 400;
     font-style: normal;
     color: hsl(24, 5%, 18%);
 }
 
 .list_instructions {
-    padding-left: 15px;
-    padding-bottom: 15px;
+    padding-left: 0.9375rem;
+    padding-bottom: 0.9375rem;
 }
 
 .list_instructions::marker {
     color: hsl(14, 45%, 36%);
-    font-weight: bold;
-    font-size: 15px;
-    
+    font-weight: 700;
+    font-size: 0.9375rem;
 }
 
 .nutrition {
     text-align: start;
 }
 
-.section_title_nutrition {
-    font-family: "Young Serif", serif;
-    font-size: 28px;
-    font-weight: 400;
-    font-style: normal;
-    color: hsl(14, 45%, 36%);
-}
-
 .description-nutrition-section {
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
-    font-size: 15px;
+    font-size: 0.9375rem;
     font-weight: 400;
     font-style: normal;
     color: hsl(24, 5%, 18%);
 }
 
-#table {
+.table {
     width: 100%;
     border-collapse: collapse;
 }
@@ -189,43 +161,36 @@ hr {
 .nutrient-item {
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
-    font-size: 15px;
+    font-size: 0.9375rem;
     font-weight: 400;
     font-style: normal;
     color: hsl(24, 5%, 18%);
-    padding-left: 30px;
-   
-    
+    padding-left: 1.875rem;
 }
 
 .quantity {
-    
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
-    font-size: 15px;
-    font-weight: 400;
+    font-size: 0.9375rem;
+    font-weight: 700;
     font-style: normal;
     color: hsl(14, 45%, 36%);
-    font-weight: bold;
 }
 
-
-#table td {
+.table td {
     border-bottom: 1px solid hsl(30, 18%, 87%);
-    padding: 10px 30px;
+    padding: 0.625rem 1.875rem;
 }
 
-#table tr:last-child td {
+.table tr:last-child td {
     border-bottom: none;
 }
 
-
 .bold {
-    font-weight: bold;
+    font-weight: 700;
 }
 
-@media (max-width: 600px) {
-
+@media (max-width: 37.5rem) {
     body {
         background-color: white;
     }
@@ -237,7 +202,7 @@ hr {
         padding: 0;
     }
 
-    #hero {
+    .hero {
         width: 100%;
         display: block;
         border-radius: 0;
@@ -249,15 +214,15 @@ hr {
     .ingredients_req,
     .instructions,
     .nutrition {
-        padding-left: 24px;
-        padding-right: 24px;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
     }
 
     .main_title {
         font-size: 2.25rem;
         line-height: 1;
-        margin-top: 32px;
-        margin-bottom: 24px;
+        margin-top: 2rem;
+        margin-bottom: 1.5rem;
     }
 
     .description,
@@ -275,13 +240,13 @@ hr {
     .ingredients_req,
     .instructions,
     .nutrition {
-        margin-top: 32px;
+        margin-top: 2rem;
     }
 
     .section_title_ingredients,
     .section_title_instructions,
     .section_title_nutrition {
-        margin-bottom: 20px;
+        margin-bottom: 1.25rem;
     }
 
     .prep_contents,
@@ -294,7 +259,7 @@ hr {
     .prep_requirements,
     .list_ingredients,
     .list_instructions {
-        margin-bottom: 12px;
+        margin-bottom: 0.75rem;
     }
 
     .prep_requirements:last-child,
@@ -303,11 +268,11 @@ hr {
         margin-bottom: 0;
     }
 
-    #table {
+    .table {
         width: 100%;
     }
 
-    #table td {
+    .table td {
         padding-left: 0;
         padding-right: 0;
     }

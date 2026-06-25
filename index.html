@@ -1,7 +1,12 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Frontend Mentor | Recipe page</title>
+
         <link rel="stylesheet" href="styles.css">
+
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap" rel="stylesheet">
@@ -12,78 +17,78 @@
     </head>
 
     <body>
-        <div class="recipe">
-            <img id="hero" src="assets/images/image-omelette.jpeg" alt="Simple omelette on a plate">
-            <h1 class="main_title">Simple Omelette Recipe</h1>
-            <p class="description">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
-            <div class="prep_time">
-                <h3 class="bold">Preparation time</h3>
-                <ul class="prep_contents">
-                    <li class="prep_requirements"> <span class="bold">Total:</span> Approximately 10 minutes</li>
-                    <li class="prep_requirements"> <span class="bold">Preparation</span>: 5 minutes</li>
-                    <li class="prep_requirements"> <span class="bold">Cooking</span>: 5 minutes</li>
+        <main>
+            <div class="recipe">
+                <img class="hero" src="assets/images/image-omelette.jpeg" alt="Simple omelette on a plate">
 
-                </ul>
+                <h1 class="main_title">Simple Omelette Recipe</h1>
+
+                <p class="description">
+                    An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+                </p>
+
+                <div class="prep_time">
+                    <p class="prep_heading">Preparation time</p>
+                    <ul class="prep_contents">
+                        <li class="prep_requirements"><span class="bold">Total:</span> Approximately 10 minutes</li>
+                        <li class="prep_requirements"><span class="bold">Preparation:</span> 5 minutes</li>
+                        <li class="prep_requirements"><span class="bold">Cooking:</span> 5 minutes</li>
+                    </ul>
+                </div>
+
+                <div class="ingredients_req">
+                    <h2 class="section_title_ingredients">Ingredients</h2>
+                    <ul class="contents_ingredients">
+                        <li class="list_ingredients">2-3 large eggs</li>
+                        <li class="list_ingredients">Salt, to taste</li>
+                        <li class="list_ingredients">Pepper, to taste</li>
+                        <li class="list_ingredients">1 tablespoon of butter or oil</li>
+                        <li class="list_ingredients">Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+                    </ul>
+                </div>
+
+                <hr>
+
+                <div class="instructions">
+                    <h2 class="section_title_instructions">Instructions</h2>
+                    <ol class="prep_instructions">
+                        <li class="list_instructions"><span class="bold">Beat the eggs</span>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
+                        <li class="list_instructions"><span class="bold">Heat the pan</span>: Place a non-stick frying pan over medium heat and add butter or oil.</li>
+                        <li class="list_instructions"><span class="bold">Cook the omelette</span>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li>
+                        <li class="list_instructions"><span class="bold">Add fillings (optional)</span>: When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
+                        <li class="list_instructions"><span class="bold">Fold and serve</span>: As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</li>
+                        <li class="list_instructions"><span class="bold">Enjoy</span>: Serve hot, with additional salt and pepper if needed.</li>
+                    </ol>
+                </div>
+
+                <hr>
+
+                <div class="nutrition">
+                    <h2 class="section_title_nutrition">Nutrition</h2>
+                    <p class="description-nutrition-section">
+                        The table below shows nutritional values per serving without the additional fillings.
+                    </p>
+
+                    <table class="table">
+                        <tr>
+                            <td class="nutrient-item">Calories</td>
+                            <td class="quantity">277kcal</td>
+                        </tr>
+                        <tr>
+                            <td class="nutrient-item">Carbs</td>
+                            <td class="quantity">0g</td>
+                        </tr>
+                        <tr>
+                            <td class="nutrient-item">Protein</td>
+                            <td class="quantity">20g</td>
+                        </tr>
+                        <tr>
+                            <td class="nutrient-item">Fat</td>
+                            <td class="quantity">22g</td>
+                        </tr>
+                    </table>
+                </div>
             </div>
-         
-            <div class="ingredients_req">
-                <h2 class="section_title_ingredients">Ingredients</h2>
-                <ul class="contents_ingredients">
-                  <li class="list_ingredients">2-3 large eggs</li>
-                  <li class="list_ingredients">Salt, to taste</li>
-                  <li class="list_ingredients">Pepper, to taste</li>
-                  <li class="list_ingredients">1 tablespoon of butter or oil</li>
-                  <li class="list_ingredients">Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>  
-                </ul>
-
-            </div>
-
-            <hr>
-            
-            <div class="instructions">
-                <h2 class="section_title_instructions">Instructions</h2>
-                <ol class="prep_instructions">
-                    <li class="list_instructions"><span class="bold">Beat the eggs</span>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
-                    <li class="list_instructions"><span class="bold">Heat the pan</span>: Place a non-stick frying pan over medium heat and add butter or oil. </li>
-                    <li class="list_instructions"><span class="bold">Cook the omelette</span>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface. </li>
-                    <li class="list_instructions"><span class="bold">Add fillings(optional)</span>: When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
-                    <li class="list_instructions"><span class="bold">Fold and serve</span>: As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate. </li>
-                    <li class="list_instructions"><span class="bold">Enjoy</span>: Serve hot, with additional salt and pepper if needed. </li>
-
-                </ol>
-
-            </div>
-
-            <hr> 
-
-            <div class="nutrition">
-                <h2 class="section_title_nutrition">Nutrition</h2>
-                <p class="description-nutrition-section">The table below shows nutritional values per serving without the additional fillings.</p>
-                <table id="table">
-                    <tr>
-                        <td class="nutrient-item">Calories</td>
-                        <td class="quantity">277kcal</td>
-                    </tr>
-
-                    
-
-                    <tr>
-                        <td class="nutrient-item">Carbs</td>
-                        <td class="quantity">0g</td>
-                    </tr>
-                    
-
-                    <tr>
-                        <td class="nutrient-item">Protein</td>
-                        <td class="quantity">20g</td>
-                    </tr>
-
-                    <tr>
-                        <td class="nutrient-item">Fat</td>
-                        <td class="quantity">22g</td>
-                    </tr>
-                </table>
-            </div>
-        </div>
+        </main>
     </body>
 </html>
